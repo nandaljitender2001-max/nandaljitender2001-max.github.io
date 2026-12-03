@@ -1,4 +1,4 @@
-// Active section highlight on scroll (single clean observer)
+// Active section highlight on scroll
 const navLinks = [...document.querySelectorAll('nav a')];
 const sections = [...document.querySelectorAll('main section[id]')];
 
@@ -19,13 +19,13 @@ const observer = new IntersectionObserver(
 
 sections.forEach((section) => observer.observe(section));
 
-// Role typewriter animation matching the blinking cursor
+// Role typewriter animation starting with "Data Analyst"
 const roleEl = document.getElementById('roleTypewriter');
 if (roleEl) {
   const roles = [
+    'Data Analyst',
     'MIS Executive',
-    'Data & Reporting Analyst',
-    'BI & Automation Specialist'
+    'Data & Reporting Analyst'
   ];
   let roleIndex = 0;
   let charIndex = roles[0].length;
